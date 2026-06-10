@@ -1,7 +1,25 @@
-# TeaMy — 設計判断ログ
+<div align="center">
 
-> 自分専用のAIチームが Discord 上で議論し、タスクの成果物を納品してくれるシステム **TeaMy** の、**設計判断の記録**です。
->
+# 🍵 TeaMy — 設計判断ログ
+
+**自分専用のAIチームが Discord 上で議論し、タスクの成果物を納品してくれるシステム**
+その開発で下した「設計判断」を、課題 → 判断 → 理由で記録しています。
+
+<br/>
+
+![status](https://img.shields.io/badge/status-設計判断ログ-0E8A16?style=for-the-badge)
+![decisions](https://img.shields.io/badge/設計判断-17件-1D76DB?style=for-the-badge)
+![core](https://img.shields.io/badge/実装コード-非公開-555555?style=for-the-badge)
+
+![built](https://img.shields.io/badge/built%20with-AI%20×%20自分の設計判断-8A2BE2?style=flat-square)
+![platform](https://img.shields.io/badge/platform-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
+![arch](https://img.shields.io/badge/architecture-Blackboard%20＋%205操作-FF8C00?style=flat-square)
+![approach](https://img.shields.io/badge/approach-open--set%20(未知への対応)-00897B?style=flat-square)
+
+</div>
+
+---
+
 > 実装コードとプロンプトは非公開とし、本リポジトリでは「**どんな課題に・どう判断し・なぜそうしたか**」という設計上の意思決定だけを公開しています。
 
 ---
